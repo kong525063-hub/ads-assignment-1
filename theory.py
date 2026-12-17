@@ -98,7 +98,7 @@ def big_o_witness() -> tuple[float, int]:
       - 0 <= t_O(n) <= c * n^2 for ALL integers n >= n0
     """
     # TODO (Commit 2): Return a valid (c, n0) for YOUR personalized t_O(n)
-    return (1, 5)
+    return (156, 1)
 
 
 def big_omega_witness() -> tuple[float, int]:
@@ -109,7 +109,7 @@ def big_omega_witness() -> tuple[float, int]:
       - t_Omega(n) >= c * n^3 for ALL integers n >= n0
     """
     # TODO (Commit 2): Return a valid (c, n0) for YOUR personalized t_Omega(n)
-    return (5, 1)
+    return (1, 5)
 
 
 def big_theta_witness() -> tuple[float, float, int]:
