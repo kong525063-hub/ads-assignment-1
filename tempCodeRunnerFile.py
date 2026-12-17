@@ -1,0 +1,2 @@
+- c > 0 and n0 >= 0 (n0 is an integer)
+      - t_Omega(n) >= c * n^3 for ALL integers n >= n0
